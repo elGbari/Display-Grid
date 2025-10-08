@@ -1,0 +1,74 @@
+/* Fondo y estructura general */
+body {
+  background-color: beige;
+  border: 5px solid #333;
+  margin: 20px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}
+
+/* Contenedor principal en dos columnas */
+.contenedor {
+  display: flex;
+  height: 100%;
+}
+
+/* Columna izquierda */
+.columna.texto {
+  flex: 1;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Espacio entre secciones */
+  justify-content: center;
+}
+
+/* Cada sección dentro de la columna de texto */
+.seccion {
+  background-color: #fff5e6;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* Columna derecha con imagen centrada */
+.columna.imagen {
+  flex: 1;
+  display: flex;
+  align-items: center;      /* Centrado vertical */
+  justify-content: center;  /* Centrado horizontal */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.columna.imagen img {
+  max-width: 100%;
+  max-height: 80%;
+  border-radius: 8px;
+}
+
+/* Listas ordenadas y desordenadas */
+ol, ul {
+  padding-left: 20px;
+  text-align: left;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+  .contenedor {
+    flex-direction: column;
+  }
+
+  .columna {
+    width: 100%;
+  }
+
+  .columna.imagen {
+    margin-top: 20px;
+  }
+}
+
+
+
